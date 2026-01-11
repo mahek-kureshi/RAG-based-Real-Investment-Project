@@ -1,0 +1,16 @@
+# utils/assumptions.py
+
+# Global Financial Assumptions
+LOAN_TENURE_YEARS = 20
+INTEREST_RATES = [8.35, 8.5, 8.6]  # Percentages
+AVG_INTEREST_RATE = sum(INTEREST_RATES) / len(INTEREST_RATES) / 100  # As decimal
+
+RENT_ESCALATION_RATE = 0.05
+PROPERTY_APPRECIATION_RATE = 0.05
+INVESTMENT_RETURN_RATE = 0.11  # MF Return
+
+TAX_SLAB_RATE = 0.30
+SECTION_24B_LIMIT = 200000
+SECTION_80C_LIMIT = 150000
+
+DOWN_PAYMENT_RATIO = 0.20 # Default assumption if not in data
